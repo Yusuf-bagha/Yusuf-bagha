@@ -1,5 +1,7 @@
 # 💫 About Me:
-I’m currently working on<br>My graduation project using React, and an e-commerce project built with Vue.js<br><br>I’m looking to collaborate on<br>Modern web applications using React, Next.js, or Vue, especially scalable and real-world projects<br><br>I’m looking for help with<br>Advanced system design patterns and optimizing large-scale frontend applications<br><br>I’m currently learning<br>Advanced Vue.js patterns, backend integration, and performance optimization techniques.<br><br>Ask me about<br>React, Next.js, JavaScript, and building production-ready frontend applications.<br>I’m currently juggling both React and Vue projects at the same time
+I’m currently working on<br>My graduation project using React, and an e-commerce project built with Vue.js<br><br>I’m looking to collaborate on<br>Modern web applications using React, Next.js, or Vue, especially scalable and real-world projects<br><br>I’m looking for help with<br>Advanced system design patterns and optimizing large-scale frontend applications<br><br>I’m currently learning<br>Advanced Vue.js patterns, backend integration, and performance optimization techniques.<br><br>Ask me about<br>React, Next.js, JavaScript, and building production-ready frontend applications.<br>
+
+I’m currently juggling both React and Vue projects at the same time
 
 
 # 💻 Tech Stack:
